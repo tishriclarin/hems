@@ -20,7 +20,7 @@ Upstream Stalwart v1.2.4 baseline. Owner-controlled main; all changes reviewed t
 | HEMS-014 | HEM integration | Pending |
 | HEMS-015 | CI and regression tests | Pending |
 | HEMS-016 | OpenTimestamps | Pending |
-| HEMS-017 | Documentation and branding | Pending |
+| HEMS-017 | Documentation and branding | Repository README and mail-family assets added for review; merge pending |
 | HEMS-018 | Backup and crash recovery | Pending |
 | HEMS-019 | Independent security review | Pending |
 | HEMS-020 | Release readiness | Pending |
