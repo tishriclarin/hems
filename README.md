@@ -1,3 +1,19 @@
+![Hermes Express Mail Server (HEMS)](assets/banner.svg)
+
+# Hermes Express Mail Server (HEMS)
+
+HEMS is the VSS-IT server project for the Hermes Express Mail platform, based on Stalwart. The [HEM client](https://github.com/tishriclarin/hermes-express-mail) is maintained separately. JMAP is the intended primary client integration.
+
+**Status:** Engineering bootstrap and audit preparation. A live HEM-to-HEMS integration, independent security review and release validation are still pending. No VSS-IT production deployment is claimed.
+
+- [Development plan](plans.md) · [AI execution plan](ai-plans.md) · [Audit notes](audits/README.md)
+- [Mail platform mark](assets/logo.svg) · [Server banner](assets/banner.svg)
+- [Public project page](https://tishriclarin.github.io/hems/) · [Stalwart upstream](https://github.com/stalwartlabs/stalwart)
+
+The original upstream README follows. Upstream features, releases and build badges do not represent HEMS validation.
+
+---
+
 <p align="center">
     <a href="https://stalw.art">
     <img src="./img/logo-red.svg" height="150">
