@@ -1,0 +1,5 @@
+# HEMS AI execution plan
+
+Use stable task IDs in plans.md. Preserve upstream notices; do not run unreviewed build scripts or contact production systems. First inventory source, unsafe Rust, FFI, proc macros, build scripts, dependencies, CI, embedded assets, network destinations and licensing. Record path, revision, evidence, severity and remediation for each finding. Then use isolated no-secret runners, pinned dependencies and bounded resources to compile and test; record exact command, tool version, exit code and evidence. Require independent human security review. Runtime declaration must be resolved against authorized environments before launch. No test results or timestamp receipts have been verified. Existing portfolio timestamp automation is not proof of enrollment.
+
+HEMS-017: Preserve upstream attribution. Reuse the existing mail-family mark and adapt only the banner wordmark for the server. Verify relative image links before merge. This change does not validate the inherited runtime.

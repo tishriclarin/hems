@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "status": "blocked-unresolved-environment",
+  "targets": [
+    {
+      "id": "debian13-x86_64",
+      "os": "Debian 13",
+      "architecture": "x86_64",
+      "runner": null,
+      "connector": null,
+      "endpoint": null,
+      "build_id": null,
+      "install_profile": null,
+      "start_profile": null,
+      "readiness_check": null,
+      "debugger": null,
+      "log_source": null,
+      "evidence_location": null,
+      "credential_broker": null
+    }
+  ]
+}
